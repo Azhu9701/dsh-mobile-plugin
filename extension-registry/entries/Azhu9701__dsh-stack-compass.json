@@ -33,7 +33,7 @@
   "capabilities": [
     "host.data"
   ],
-  "version": "1.5.7",
+  "version": "1.5.8",
   "added": "2026-12-10",
   "extensions": [
     {
